@@ -13,7 +13,7 @@ This directory contains the documentation, exploits, and configurations for the 
 ## Technical Toolkit
 
 - **Host OS:** Omarchy (Arch Linux) with BlackArch repository.
-- **Network:** OpenVPN (via `challenge_lab_samura.ovpn`).
+- **Network:** OpenVPN (personal lab config downloaded from Hack Smarter, kept out of Git).
 - **Tools:** RustScan, Nmap, Feroxbuster, JoomScan, Netcat, Python3, Ruby.
 
 ## Execution Workflow
@@ -37,7 +37,6 @@ This directory contains the documentation, exploits, and configurations for the 
 - **`GEMINI.md`**: This instructional context.
 - **`Samurai_Lab WalkThrough By Mr.DCT.md`**: Detailed step-by-step guide with screenshots.
 - **`joomlaXploit.rb`**: Ruby script for CVE-2023-23752 automation.
-- **`challenge_lab_samura.ovpn`**: Lab VPN configuration.
 - **`screenshots/`**: Visual documentation of the exploit path.
 
 ## Flags & Validation

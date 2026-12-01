@@ -23,16 +23,15 @@ This repository contains a professional walkthrough and the supporting tools for
 ├── screenshots/               # Visual documentation of the exploit path
 ├── Samurai_Lab WalkThrough... # Professional step-by-step report
 ├── joomlaXploit.rb            # Automation tool for CVE-2023-23752
-├── challenge_lab_samura.ovpn  # VPN configuration for the lab
 └── README.md                  # This file
 ```
 
 ## 🚀 Getting Started
 
 ### 1. Connect to the Lab
-Ensure you have the target IP mapped to `samurai.hsm` in your `/etc/hosts` file.
+Download your own VPN config from the Samurai lab page on Hack Smarter. It contains a private key, so keep it out of Git. Then make sure the target IP is mapped to `samurai.hsm` in your `/etc/hosts` file.
 ```bash
-sudo openvpn challenge_lab_samura.ovpn
+sudo openvpn /path/to/your-lab-config.ovpn
 ```
 
 ### 2. Information Disclosure
